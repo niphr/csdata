@@ -1,3 +1,11 @@
+# Version 2026.11.27
+
+- The code passes the lint gate of the shared `static-checks` CI job.
+- `nor_population_by_age_cats()` and `nor_population_by_sex_age_cats()` use
+  `&&` and `||` in `if()` conditions. Results for logical arguments do not change.
+- The internal error from `check_ref_to_new()` no longer shows the call.
+
+
 # Version 2026.8.21
 
 - The package drops `magrittr`. Every `%>%` is now the base pipe `|>`, and

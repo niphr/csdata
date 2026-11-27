@@ -3,7 +3,7 @@
   version <- tryCatch(
     utils::packageDescription("csdata", fields = "Version"),
     warning = function(w){
-      1
+      return(1)
     }
   )
 
@@ -13,4 +13,5 @@
     "\n",
     "https://niphr.github.io/csdata/"
   ))
+  return(invisible(NULL))
 }

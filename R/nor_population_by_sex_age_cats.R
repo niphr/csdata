@@ -81,7 +81,7 @@ nor_population_by_sex_age_cats <- function(
   for (i in seq_along(cats)) {
     vals <- cats[[i]]
     name <- names(cats)[i]
-    if (include_total_age & i == length(cats)) {
+    if (include_total_age && i == length(cats)) {
       name <- "total"
     } else if (is.null(name)) {
       name <- paste0(
@@ -89,7 +89,7 @@ nor_population_by_sex_age_cats <- function(
         "_",
         formatC(vals[length(vals)], width = 3, flag = "0")
       )
-    } else if (is.na(name) | name == "") {
+    } else if (is.na(name) || name == "") {
       name <- paste0(
         formatC(vals[1], width = 3, flag = "0"),
         "_",
@@ -110,7 +110,7 @@ nor_population_by_sex_age_cats <- function(
   if (include_9999) {
     x <- retval[calyear == format.Date(Sys.time(), "%Y")]
     x[, calyear := 9999]
-    retval <- rbindlist(list(retval, x), use.names = T)
+    retval <- rbindlist(list(retval, x), use.names = TRUE)
   }
 
   return(retval)

@@ -110,9 +110,9 @@ nor_loc_hierarchy_from_to <- function(
   }
 
   if (include_to_name) {
-    d <- d[, c(col_from, col_to, col_to_name), with = F]
+    d <- d[, c(col_from, col_to, col_to_name), with = FALSE]
   } else {
-    d <- d[, c(col_from, col_to), with = F]
+    d <- d[, c(col_from, col_to), with = FALSE]
   }
   d <- stats::na.omit(d)
 
@@ -236,5 +236,5 @@ nor_locations_hierarchy_from_to <- function(
     )
   }
   retval <- unique(rbindlist(retval))
-  retval
+  return(retval)
 }

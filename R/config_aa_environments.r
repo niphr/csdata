@@ -86,4 +86,5 @@ set_config <- function(border_nor = NULL) {
     stopifnot(border_nor == 2024)
     config$border_nor <- border_nor
   }
+  return(invisible(border_nor))
 }

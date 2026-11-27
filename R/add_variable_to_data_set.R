@@ -12,7 +12,7 @@ add_granularity_geo_to_data_set.data.table <- function(
     )
   ]
   data.table::shouldPrint(x)
-  invisible(x)
+  return(invisible(x))
 }
 
 #' Add a granularity_geo column to a data set
@@ -60,7 +60,7 @@ add_iso3_to_data_set.data.table <- function(x) {
 
   x[, iso3 := location_code_to_iso3(x)]
   data.table::shouldPrint(x)
-  invisible(x)
+  return(invisible(x))
 }
 
 #' Add an iso3 column to a data set

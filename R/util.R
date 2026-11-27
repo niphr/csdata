@@ -16,12 +16,13 @@ check_ref_to_new <- function(xref, xnew) {
   }
 
   if (fail) {
-    stop("\n", error_msg)
+    stop("\n", error_msg, call. = FALSE)
   }
+  return(invisible(NULL))
 }
 
 zero_string <- function(n){
   x <- stringr::str_c(rep("0", n), collapse = "")
-  x
+  return(x)
 }
 
