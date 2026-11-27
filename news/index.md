@@ -1,5 +1,15 @@
 # Changelog
 
+## Version 2026.11.27
+
+- The code passes the lint gate of the shared `static-checks` CI job.
+- [`nor_population_by_age_cats()`](https://niphr.github.io/csdata/reference/nor_population_by_age_cats.md)
+  and
+  [`nor_population_by_sex_age_cats()`](https://niphr.github.io/csdata/reference/nor_population_by_sex_age_cats.md)
+  use `&&` and `||` in `if()` conditions. Results for logical arguments
+  do not change.
+- The internal error from `check_ref_to_new()` no longer shows the call.
+
 ## Version 2026.8.21
 
 - The package drops `magrittr`. Every `%>%` is now the base pipe `|>`,

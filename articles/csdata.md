@@ -22,13 +22,13 @@ lookups.
 
 csdata exports thirteen objects. These five do most of the work.
 
-| Function                                                                                                   | Use it when you need                                                     |
-|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| [`nor_locations_names()`](https://niphr.github.io/csdata/reference/nor_locations_names.md)                 | The list of places, and which level each place sits at.                  |
-| `nor_locations_hierarchy_from_to(from, to)`                                                                | To map one level onto another, such as every municipality to its county. |
+| Function | Use it when you need |
+|----|----|
+| [`nor_locations_names()`](https://niphr.github.io/csdata/reference/nor_locations_names.md) | The list of places, and which level each place sits at. |
+| `nor_locations_hierarchy_from_to(from, to)` | To map one level onto another, such as every municipality to its county. |
 | [`nor_locations_redistricting()`](https://niphr.github.io/csdata/reference/nor_locations_redistricting.md) | Weights to move data recorded under older borders onto the 2024 borders. |
-| `nor_population_by_age_cats(cats)`                                                                         | Denominators: population in the age bands you choose.                    |
-| `nor_population_by_sex_age_cats(cats)`                                                                     | The same denominators, split by sex.                                     |
+| `nor_population_by_age_cats(cats)` | Denominators: population in the age bands you choose. |
+| `nor_population_by_sex_age_cats(cats)` | The same denominators, split by sex. |
 
 All five take a `border` argument. `2024` is the only value they accept.
 Any other value stops with an error.
@@ -123,15 +123,7 @@ For an age range, join the two ages with an underscore (e.g. `005_010`).
 Use `085p` rather than `>=085` or `85+`. This keeps the conversion from
 long to wide format straightforward.
 
-| Valid ages in the csverse format |           |                                  |
-|----------------------------------|-----------|----------------------------------|
-| Value                            | class     | Definition                       |
-| "000"                            | character | One year age group (0 year olds) |
-| "079"                            | character | One year age group(79 year olds) |
-| "000_004"                        | character | Age span of 0-4 year olds        |
-| "065p"                           | character | Age span of \>=65 year olds      |
-| "missing"                        | character | Missing/unknown                  |
-| "total"                          | character | Everyone                         |
+[TABLE]
 
 This format keeps data sorted correctly. It also produces valid variable
 names in wide format.
@@ -142,12 +134,6 @@ A missing age SHOULD be coded as `"missing"`.
 
 Sex MUST be coded as a character.
 
-| Valid sexes in the csverse format |           |                 |
-|-----------------------------------|-----------|-----------------|
-| Value                             | class     | Definition      |
-| "male"                            | character | Male            |
-| "female"                          | character | Female          |
-| "missing"                         | character | Missing/unknown |
-| "total"                           | character | Everyone        |
+[TABLE]
 
 A missing sex SHOULD be coded as `"missing"`.
