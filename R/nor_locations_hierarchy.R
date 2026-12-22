@@ -1,4 +1,3 @@
-# nor_loc_hierarchy_from_to(from = 'county', to = 'municip')
 nor_loc_hierarchy_from_to <- function(
   from,
   to,
